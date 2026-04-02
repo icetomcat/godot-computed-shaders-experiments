@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://t7hfeqprhp7h"]
+
+[ext_resource type="Script" uid="uid://c7r1w2pprvuot" path="res://controllers/agent_instances_controller/agent_instances_controller.gd" id="1_xpki0"]
+
+[node name="AgentInstancesController" type="Node" unique_id=192183876]
+script = ExtResource("1_xpki0")

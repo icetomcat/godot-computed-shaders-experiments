@@ -1,0 +1,14 @@
+[remap]
+
+importer="glsl"
+type="RDShaderFile"
+uid="uid://bkx7b0b1o0ntg"
+path="res://.godot/imported/apply_velocity.glsl-0dd69f92005f31522c61ad583525a540.res"
+
+[deps]
+
+source_file="res://controllers/agent_instances_controller/apply_velocity.glsl"
+dest_files=["res://.godot/imported/apply_velocity.glsl-0dd69f92005f31522c61ad583525a540.res"]
+
+[params]
+

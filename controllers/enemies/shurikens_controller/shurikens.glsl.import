@@ -1,0 +1,14 @@
+[remap]
+
+importer="glsl"
+type="RDShaderFile"
+uid="uid://bacajlwwrgtd8"
+path="res://.godot/imported/shurikens.glsl-1b19ba28595e8779668a098876c29783.res"
+
+[deps]
+
+source_file="res://controllers/enemies/shurikens_controller/shurikens.glsl"
+dest_files=["res://.godot/imported/shurikens.glsl-1b19ba28595e8779668a098876c29783.res"]
+
+[params]
+

@@ -1,0 +1,14 @@
+[remap]
+
+importer="glsl"
+type="RDShaderFile"
+uid="uid://cm4ybfxenkgp6"
+path="res://.godot/imported/push.glsl-3c2ae65072c90df5df57d8e222cc3e93.res"
+
+[deps]
+
+source_file="res://controllers/agent_instances_controller/push.glsl"
+dest_files=["res://.godot/imported/push.glsl-3c2ae65072c90df5df57d8e222cc3e93.res"]
+
+[params]
+

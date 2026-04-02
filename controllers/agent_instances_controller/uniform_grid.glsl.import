@@ -1,0 +1,14 @@
+[remap]
+
+importer="glsl"
+type="RDShaderFile"
+uid="uid://br1rsth5xkxs5"
+path="res://.godot/imported/uniform_grid.glsl-871e5ee8c216334a19e97fd5de2e94f9.res"
+
+[deps]
+
+source_file="res://controllers/agent_instances_controller/uniform_grid.glsl"
+dest_files=["res://.godot/imported/uniform_grid.glsl-871e5ee8c216334a19e97fd5de2e94f9.res"]
+
+[params]
+
